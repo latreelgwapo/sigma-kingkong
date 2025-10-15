@@ -1,0 +1,65 @@
+body {
+  background-repeat: no-repeat;
+  background-size: 250%;
+  background-image: url(https://static.vecteezy.com/system/resources/thumbnails/028/627/219/small_2x/landscape-concept-background-beautiful-meadows-in-springtime-created-with-ai-generative-free-photo.jpg);
+
+
+}
+
+.div1 {
+  text-align: center;
+
+}
+
+.div6 {
+  text-align: center;
+}
+.div6 :hover{ 
+color: white;
+}
+.div2 :hover {
+  color: rgba(85, 0, 255, 0.9);
+  cursor: cell;
+  text-shadow: 2px 5px black;
+}
+
+.div3 {
+  background-color: rgba(226, 43, 113, 0.464);
+  border-radius: 5px;
+  width: 100%;
+  height: 90px;
+  padding: 30px;
+  text-align: justify;
+  font-size: 17px;
+  font-family: tahoma;
+  border-style: solid;
+  margin: 14px;
+  box-shadow: 2px 5px black;
+}
+
+.div7 h1{
+  background-color: rgba(64, 226, 43, 0.205);
+  border-radius: 5px;
+  width: 100%;
+  height: 70px;
+  padding: 20px;
+  text-align: center;
+  font-size: 17px;
+  font-family: tahoma;
+  border-style: solid;
+  margin: 14px;
+  box-shadow: 5px 10px black;
+}
+
+.div1 img {
+
+  box-shadow: 5px 10px black;
+}
+
+.imgsource {
+  border-style: solid;
+  border-color: rgba(220, 20, 60, 0.774);
+}
+.div8 {
+  text-align: justify;
+}
